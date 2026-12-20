@@ -1,0 +1,6 @@
+services:
+  boardmanager:
+    image: boardmanager
+    build:
+      context: .
+      dockerfile: ./Dockerfile
